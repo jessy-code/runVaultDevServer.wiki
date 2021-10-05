@@ -1,0 +1,13 @@
+# python3 runVaultDevServer/ -h
+usage: [-h] [--unseal_key_path UNSEAL_KEY_PATH] mode
+
+Script which start or stop a vault dev server
+
+##  positional arguments:
+  mode                  start to start a dev vault server. stop to stop it.
+
+##  optional arguments:
+  -h, --help            show this help message and exit
+  --unseal_key_path UNSEAL_KEY_PATH
+                        File path where the unseal key will be stored
+
