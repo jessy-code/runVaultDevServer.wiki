@@ -1,0 +1,4 @@
+- Vault dev server installed on a centos computer.
+   see https://www.vaultproject.io/ to download and install it
+
+
